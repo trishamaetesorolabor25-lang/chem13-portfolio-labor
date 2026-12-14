@@ -1,0 +1,18 @@
+CHEM 13 Organic Chemistry (Lecture)
+Asynchronous Activity No. 4: Build It, Read It
+AI and Software Tool Use Disclosure
+
+1. Primary Analysis Software
+- Tool: DOE Workbench (Version 1.1) [Offline HTML application]
+- Citation: Barajas, J. R. B. (2026). DOE Workbench (Version 1.1) [Offline HTML application]. Course software for CHEM 13 Organic Chemistry (Lecture), Bicol University.
+- Purpose of Use: Used to construct all four 2^k full factorial designs (with random seed = 1), enter and verify experimental data, evaluate effects, perform ANOVA and residual diagnostics, generate model graphs, and export the required project files (.doe.json), 300-dpi PNG figures, and PDF reports.
+
+2. Artificial Intelligence Tool Used
+- Tool: Claude (Anthropic)
+- Purpose of Use: Used strictly as a learning and verification aid to:
+  * Provide step-by-step workflow instructions for navigating the activity requirements and DOE Workbench steps.
+  * Explain the statistical concepts and organic chemistry principles behind each of the four cases to support my understanding.
+  * Double-check and verify my hand calculations, equations, and numerical outputs against the DOE Workbench results.
+
+3. Student Responsibility Statement
+I confirm that I built all designs, entered the datasets, exported all figures and project files in DOE Workbench, and wrote all predictions, interpretations, and organic chemistry conclusions in my own words.
